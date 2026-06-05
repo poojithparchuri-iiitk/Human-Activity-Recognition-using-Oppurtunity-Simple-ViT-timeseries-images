@@ -1,0 +1,1 @@
+# Human-Activity-Recognition-using-Oppurtunity-Simple-ViT-timeseries-images
